@@ -99,8 +99,11 @@ Developed a dedicated executive insights page translating analytical findings in
 📂 **Project Files**
 
 - README.md (https://github.com/josephchibueze/Ecommerce-Performance-Analysis/edit/main/README.md): Project overview, methodology, key metrics and findings.
+  
 - images/ecommerce-dashboard.png (https://github.com/josephchibueze/Ecommerce-Performance-Analysis/blob/main/ecommerce%20dashboard.jpg): Main dashboard screenshot.
+  
 - images/key-findings.png (https://github.com/josephchibueze/Ecommerce-Performance-Analysis/blob/main/ecommerce%20keyfindings.png): Key analytical findings.
+  
 - images/executive-recommendations.png (https://github.com/josephchibueze/Ecommerce-Performance-Analysis/blob/main/ecommerce%20recommendations.png): Business recommendations.
 
 🔗 **How to View My Work**
