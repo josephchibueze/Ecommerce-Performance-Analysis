@@ -1,6 +1,6 @@
 # Ecommerce-Performance-Analysis
 
-📈 **E-commerce Performance Analysis | Power BI**
+📈 **E-commerce Performance Analysis Dashboard | Power BI** (https://github.com/josephchibueze/Ecommerce-Performance-Analysis/blob/main/ecommerce%20dashboard.jpg)
 
 📌 **Project Overview**
 
